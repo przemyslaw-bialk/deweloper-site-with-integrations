@@ -19,7 +19,7 @@ const ApartmentBackgroundSection = () => {
       <SectionWrapper className="relative max-w-7xl p-10">
         <MainTitle>Atrakcyjna cena</MainTitle>
         <SectionText classname="text-primary">
-          789 000 zł - 7445,50 zł/m² <br />{" "}
+          789 000 zł - 7801,07 zł/m² <br />{" "}
         </SectionText>
         <ButtonMain href="/contact" className="mt-6">
           Umów się na spotkanie

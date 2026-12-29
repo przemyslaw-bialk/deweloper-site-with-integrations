@@ -5,12 +5,12 @@ const ApartmentUpperFloorTable = () => {
     {
       nr: "A1",
       name: "Komunikacja",
-      area: 5.75,
+      area: 4.94,
     },
     {
       nr: "A2",
       name: "Pokój",
-      area: 14.1,
+      area: 17.07,
     },
     {
       nr: "A3",
@@ -20,12 +20,12 @@ const ApartmentUpperFloorTable = () => {
     {
       nr: "A4",
       name: "Pokój",
-      area: 9.33,
+      area: 10.8,
     },
     {
       nr: "A5",
       name: "Pokój",
-      area: 6.91,
+      area: 8.24,
     },
   ];
   return (

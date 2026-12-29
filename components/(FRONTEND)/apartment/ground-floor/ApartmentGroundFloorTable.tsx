@@ -5,32 +5,32 @@ const ApartmentGroundFloorTable = () => {
     {
       nr: "A1",
       name: "Wiatrołap",
-      area: 5.53,
+      area: 4.35,
     },
     {
       nr: "A2",
-      name: "Pokój",
-      area: 8.97,
+      name: "Garderoba",
+      area: 8.71,
     },
     {
       nr: "A3",
       name: "Kuchnia",
-      area: 5.67,
+      area: 6.34,
     },
     {
       nr: "A4",
       name: "Pokój dzienny",
-      area: 26.27,
+      area: 23.74,
     },
     {
       nr: "A5",
       name: "Komunikacja",
-      area: 10.46,
+      area: 6.29,
     },
     {
       nr: "A6",
       name: "Łazienka",
-      area: 1.76,
+      area: 2.89,
     },
   ];
 
